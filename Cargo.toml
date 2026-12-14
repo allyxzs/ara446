@@ -1,0 +1,18 @@
+[package]
+name = "ara446"
+version = "0.1.0"
+edition = "2021"
+description = "ARA 446 Moinho — perfil de build local a partir de logs, sem rede e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara446"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara446"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
