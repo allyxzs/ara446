@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460">
+<rect width="820" height="460" fill="#f3e9d2"/>
+<rect x="0" y="428" width="820" height="32" fill="#3e7d8c"/>
+<path d="M14 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M66 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M118 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M170 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M222 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M274 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M326 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M378 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M430 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M482 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M534 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M586 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M638 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M690 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M742 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<path d="M794 444 q13 -7 26 0 q13 7 26 0" fill="none" stroke="#bfe3ea" stroke-width="2.5"/>
+<text x="36" y="52" font-family="Georgia,serif" font-size="27" font-weight="bold" fill="#4a3220">ARA 446 — Moinho</text>
+<text x="36" y="78" font-family="Georgia,serif" font-size="15" fill="#6b4e33">Segundos por etapa do build: atual (trigo) × anterior (palha)</text>
+<rect x="560" y="34" width="18" height="12" fill="#b06a28"/>
+<text x="584" y="45" font-family="Georgia,serif" font-size="13" fill="#4a3220">atual · total 104s</text>
+<rect x="560" y="54" width="18" height="12" fill="#d9c08a"/>
+<text x="584" y="65" font-family="Georgia,serif" font-size="13" fill="#4a3220">anterior · total 96s</text>
+<text x="158" y="132" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3220">compilar</text>
+<rect x="170.0" y="108.0" width="398.3" height="13" rx="6" fill="#d9c08a"/>
+<text x="575.3" y="119.0" font-family="Georgia,serif" font-size="12" fill="#8a6d3b">42s</text>
+<rect x="170.0" y="125.0" width="550.0" height="17" rx="8" fill="#9c3d1e"/>
+<text x="727.0" y="139.0" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#4a3220">58s</text>
+<text x="158" y="194" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3220">testar</text>
+<rect x="170.0" y="170.0" width="237.1" height="13" rx="6" fill="#d9c08a"/>
+<text x="414.1" y="181.0" font-family="Georgia,serif" font-size="12" fill="#8a6d3b">25s</text>
+<rect x="170.0" y="187.0" width="227.6" height="17" rx="8" fill="#b06a28"/>
+<text x="404.6" y="201.0" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#4a3220">24s</text>
+<text x="158" y="256" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3220">empacotar</text>
+<rect x="170.0" y="232.0" width="75.9" height="13" rx="6" fill="#d9c08a"/>
+<text x="252.9" y="243.0" font-family="Georgia,serif" font-size="12" fill="#8a6d3b">8s</text>
+<rect x="170.0" y="249.0" width="75.9" height="17" rx="8" fill="#b06a28"/>
+<text x="252.9" y="263.0" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#4a3220">8s</text>
+<text x="158" y="318" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3220">lint</text>
+<rect x="170.0" y="311.0" width="56.9" height="17" rx="8" fill="#b06a28"/>
+<text x="233.9" y="325.0" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#4a3220">6s</text>
+<text x="174" y="305" font-family="Georgia,serif" font-size="12" font-style="italic" fill="#8a6d3b">etapa nova</text>
+<text x="158" y="380" text-anchor="end" font-family="Georgia,serif" font-size="15" fill="#4a3220">dependencias</text>
+<rect x="170.0" y="356.0" width="170.7" height="13" rx="6" fill="#d9c08a"/>
+<text x="347.7" y="367.0" font-family="Georgia,serif" font-size="12" fill="#8a6d3b">18s</text>
+<rect x="170.0" y="373.0" width="37.9" height="17" rx="8" fill="#b06a28"/>
+<text x="214.9" y="387.0" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#4a3220">4s</text>
+<text x="36" y="418" font-family="Georgia,serif" font-size="13" fill="#6b4e33">Gargalo: compilar, 58s (58% das etapas) · cache 80% · regressão de +16s (+38,1%)</text>
+</svg>

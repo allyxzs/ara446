@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="200" viewBox="0 0 820 200">
+  <rect width="820" height="200" fill="#bfe0e8"/>
+  <rect y="168" width="820" height="32" fill="#3e7d8c"/>
+  <path d="M0 184 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0 q26 -8 52 0 q26 8 52 0" fill="none" stroke="#bfe3ea" stroke-width="3"/>
+  <ellipse cx="150" cy="172" rx="150" ry="26" fill="#a9b96e"/>
+  <polygon points="118,168 182,168 168,74 132,74" fill="#cbb99a" stroke="#a98f68" stroke-width="3"/>
+  <path d="M124 140 h52 M128 112 h44 M131 90 h38" stroke="#a98f68" stroke-width="3"/>
+  <polygon points="150,34 186,76 114,76" fill="#8a4a2a"/>
+  <rect x="140" y="132" width="20" height="36" rx="10" fill="#6e4a2a"/>
+  <rect x="141" y="94" width="18" height="24" rx="8" fill="#f2c14e" stroke="#4a3220" stroke-width="3"/>
+  <g stroke="#6e4a2a" stroke-width="7" stroke-linecap="round">
+    <line x1="150" y1="62" x2="196" y2="16"/>
+    <line x1="150" y1="62" x2="196" y2="108"/>
+    <line x1="150" y1="62" x2="104" y2="108"/>
+    <line x1="150" y1="62" x2="104" y2="16"/>
+  </g>
+  <g fill="#f7efdb" stroke="#6e4a2a" stroke-width="3">
+    <polygon points="196,16 214,30 178,52 168,34"/>
+    <polygon points="196,108 182,126 160,90 178,80"/>
+    <polygon points="104,108 86,94 122,72 132,90"/>
+    <polygon points="104,16 118,-2 140,34 122,44"/>
+  </g>
+  <circle cx="150" cy="62" r="10" fill="#4a3220"/>
+  <text x="248" y="92" font-family="Georgia,serif" font-size="46" font-weight="bold" fill="#4a3220">ARA 446 — Moinho</text>
+  <text x="250" y="128" font-family="Georgia,serif" font-size="21" font-style="italic" fill="#6b4e33">O build, moído etapa por etapa</text>
+  <text x="250" y="156" font-family="Georgia,serif" font-size="15" fill="#6b4e33">perfil de build a partir de logs · gargalos · cache · regressões · 100% local</text>
+</svg>
